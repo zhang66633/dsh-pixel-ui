@@ -7,8 +7,8 @@
 > 把 DeepSeek Harness 换成像素 RPG 风：九套主题、全套控件与光标重绘，一键切回现代 UI。
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-brightgreen)
-![dsh](https://img.shields.io/badge/dsh-0.2.1--rc.5-blue)
-![version](https://img.shields.io/badge/version-1.13.2-F4D03F)
+![dsh](https://img.shields.io/badge/dsh-0.3.0--rc.2-blue)
+![version](https://img.shields.io/badge/version-1.14.0-F4D03F)
 ![themes](https://img.shields.io/badge/themes-9-orange)
 ![contrast](https://img.shields.io/badge/WCAG-AA%20audited-brightgreen)
 
@@ -51,7 +51,7 @@
 dsh plugin add dsh-pixel-ui
 
 # 或 GitHub Releases 的 tgz
-dsh plugin add ./dsh-pixel-ui-1.13.2.tgz
+dsh plugin add ./dsh-pixel-ui-1.14.0.tgz
 
 # 或源码 link
 dsh plugin add github:zhang66633/dsh-pixel-ui
@@ -69,8 +69,8 @@ dsh plugin add github:zhang66633/dsh-pixel-ui
 
 ## 兼容
 
-- **DSH**：目标 `0.2.1-rc.5`（真实宿主九套验证）；声明范围 `0.1.0-rc.6` ~ `0.2.x`，`engines.dsh` / dsh peers / `dshReleases` 三处一致。
-- **DSH Desktop**：2.0.x，web 兼容模式/高级模式均可。
+- **DSH**：目标 `0.3.0-rc.2`（真实宿主验证）；声明范围 `0.1.0-rc.6` ~ `0.3.x`，`engines.dsh` / dsh peers / `dshReleases` 三处一致。
+- **DSH Desktop**：0.3.x（随 dsh 0.3.0-rc.2 打包），web 兼容模式/高级模式均可。
 - **浏览器**：现代 Chromium / Firefox；CSS 变量 + SVG 光标 + 本地字体。
 - **无障碍**：九主题全部通过 WCAG AA；`prefers-reduced-motion` 下关闭动效。
 
