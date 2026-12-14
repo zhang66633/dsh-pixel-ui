@@ -338,6 +338,7 @@ console.log('== client: registration ==')
     assert.ok(css.includes("html[data-pixel-theme='pixel-papernote'] :is(button, input, select, textarea"), 'papernote still overrides pencil for blocked states')
     assert.ok(css.includes("button[class*='newSession']"), 'host new-session button is themed')
     assert.ok(css.includes('[data-placeholder]::before'), 'Lexical composer placeholder is themed')
+    assert.ok(css.includes('[data-composer-placeholder]'), 'DSH 0.3 composer placeholder node is themed')
     // The `border` shorthand only takes ONE width; `border: 6px 10px solid`
     // is invalid and silently leaves border-width at 0, so the border-image
     // paints over the content instead of reserving space. Widths must go
